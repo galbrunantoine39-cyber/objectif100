@@ -1,0 +1,23 @@
+name: Compiler le mod
+
+on:
+  workflow_dispatch:
+  push:
+
+jobs:
+  windows:
+    name: Windows
+    runs-on: windows-latest
+
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Compiler
+        id: build
+        uses: geode-sdk/build-geode-mod@main
+
+      - name: Recuperer le mod
+        uses: actions/upload-artifact@v7
+        with:
+          name: objectif100
+          path: ${{ steps.build.outputs.build-output }}/*.geode
