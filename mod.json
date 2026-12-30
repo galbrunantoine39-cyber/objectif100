@@ -1,0 +1,31 @@
+{
+    "geode": "6.2.0",
+    "gd": {
+        "win": "2.2091"
+    },
+    "id": "moi.objectif100",
+    "name": "Objectif 100",
+    "version": "v1.0.0",
+    "developer": "Moi",
+    "description": "Fais chaque start pos jusqu'a 100%, une par une.",
+    "settings": {
+        "auto-switch": {
+            "type": "bool",
+            "name": "Changer de start pos tout seul",
+            "description": "Place le joueur sur la start pos de l'objectif.",
+            "default": true
+        },
+        "blitzkrieg": {
+            "type": "bool",
+            "name": "Mode Blitzkrieg complet",
+            "description": "Fait aussi les morceaux entre les start pos, puis deux par deux, etc. Rouvre le niveau apres avoir change.",
+            "default": false
+        },
+        "show-label": {
+            "type": "bool",
+            "name": "Afficher l'objectif en jeu",
+            "description": "Texte en bas a gauche pendant que tu joues.",
+            "default": true
+        }
+    }
+}
