@@ -1,0 +1,31 @@
+{
+    "geode": "6.2.0",
+    "gd": {
+        "win": "2.2091"
+    },
+    "id": "moi.objectif100",
+    "name": "Objectif 100",
+    "version": "v2.0.0",
+    "developer": "Moi",
+    "description": "La methode Blitzkrieg : chaque start pos est un objectif, etape par etape.",
+    "settings": {
+        "auto-next": {
+            "type": "bool",
+            "name": "Changer de start pos tout seul",
+            "description": "Te place sur la start pos du run a faire. Blitzkrieg ne le fait pas.",
+            "default": false
+        },
+        "ignore-practice": {
+            "type": "bool",
+            "name": "Ne pas compter le mode practice",
+            "description": "Les essais en practice ne sont pas gardes.",
+            "default": false
+        },
+        "show-label": {
+            "type": "bool",
+            "name": "Afficher le run en jeu",
+            "description": "Petit texte en bas a gauche pendant que tu joues.",
+            "default": true
+        }
+    }
+}
